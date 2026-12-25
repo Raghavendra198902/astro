@@ -103,3 +103,13 @@ Thumbs.db
 
 # Snyk Security Extension - AI Rules (auto-generated)
 .github/instructions/snyk_rules.instructions.md
+
+# DDS security: untracked local runtime configuration
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+!**/.env.production.template
+*.key
+*.p12
+*.pfx
